@@ -34,6 +34,20 @@ The Collateral Management module enables the bank to:
 ## 4. Table Name
 
 **bank_collaterals**
+
+```sql
+CREATE TABLE bank_collaterals (
+    collateral_id        BIGINT PRIMARY KEY,
+    customer_name        TEXT,
+    collateral_type      TEXT,
+    collateral_value     DECIMAL(18,2),
+    pledged_amount       DECIMAL(18,2),
+    linked_product       TEXT,
+    collateral_status    TEXT,
+    expiry_date          DATE,
+    remarks              TEXT
+);
+```
 ---
 
 ## 5. Table Structure
