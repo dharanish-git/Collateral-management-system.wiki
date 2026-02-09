@@ -34,9 +34,6 @@ The Collateral Management module enables the bank to:
 ## 4. Table Name
 
 **bank_collaterals**
-
-This name follows domain-driven and professional banking naming conventions.
-
 ---
 
 ## 5. Table Structure
